@@ -24,6 +24,12 @@ const jost = Jost({
 });
 
 export const metadata: Metadata = {
+  /* Absolute URL base for resolving og:image and canonical links.
+     Set NEXT_PUBLIC_SITE_URL to the production domain at build time
+     (e.g. https://wiremesh.pages.dev or https://www.wiremesh.studio). */
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://wiremesh.pages.dev"
+  ),
   title: {
     default: "Wiremesh Design Studio — Interior Design in Dhaka: Residential, Office, Showroom, Hotel & Resort",
     template: "%s — Wiremesh Design Studio",

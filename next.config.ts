@@ -1,9 +1,13 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  /* Static export — the site is fully prerendered (all routes have
+     generateStaticParams / are static), so it deploys to Cloudflare
+     Pages as plain files in `out/`. Note: `next start` is not
+     available with output: "export"; local development via
+     `next dev` is unaffected. */
+  output: "export",
+
   allowedDevOrigins: [
     "127.0.0.1",
     "localhost",

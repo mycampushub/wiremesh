@@ -1,0 +1,13 @@
+# Cloudflare Pages headers — long-cache hashed build assets,
+# moderate cache for images and meta assets (safe after redeploy).
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=86400
+
+/icon.svg
+  Cache-Control: public, max-age=86400
+
+/opengraph-image.jpg
+  Cache-Control: public, max-age=86400
