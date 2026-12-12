@@ -1,17 +1,20 @@
 /**
  * Shared Google Maps constants.
  *
- * The pin marks the studio's OFFICE in Baridhara DOHS (confirmed).
+ * The pin marks the studio's OFFICE at Uday Green Garden on the
+ * DIU Campus Road, Madani Avenue (confirmed).
  * The factory — where furniture & joinery are built — sits in
  * Uttarbadda and is listed alongside the office wherever the full
  * address block is shown (footer, contact page).
  */
 
 /** The design studio — where clients meet the team. */
-export const OFFICE_ADDRESS = "House 308, Road 04, Baridhara DOHS, Dhaka 1206, Bangladesh";
+export const OFFICE_ADDRESS =
+  "Uday Green Garden, DIU Campus Road, Madani Avenue, Dhaka 1212, Bangladesh";
 
 /** Short form for chips and captions. */
-export const OFFICE_ADDRESS_SHORT = "House 308, Road 04, Baridhara DOHS · Dhaka 1206";
+export const OFFICE_ADDRESS_SHORT =
+  "Uday Green Garden, DIU Campus Road · Madani Avenue, Dhaka 1212";
 
 /** The workshop — furniture, joinery & fit-out production. */
 export const FACTORY_ADDRESS = "Munshibari, Satarkul, Uttarbadda, Dhaka 1212, Bangladesh";

@@ -443,6 +443,111 @@ export const SERVICES: Service[] = [
     metaDescription:
       "Hotel and resort interior design in Bangladesh — lobbies, restaurants, guest rooms, spa and banquet spaces with FF&E procurement, designed and delivered turnkey by Wiremesh Design Studio.",
   },
+  {
+    slug: "restaurant-interior-design",
+    name: "Restaurant Interior Design",
+    short: "Restaurant",
+    summary:
+      "Restaurants, cafés and lounges designed around the table — façade and entrance to bar, dining hall and private rooms — composed to turn covers into loyalty.",
+    heroPre: "Restaurant",
+    heroAccent: "Interior Design",
+    heroImg: "/images/dining-library.jpg",
+    heroMeta: "Restaurants & Cafés · Dhaka, Bangladesh",
+    intro:
+      "Restaurant interior design in Dhaka — from façade and entrance to bar, dining hall, open kitchen and private dining — restaurants, cafés and lounges composed around the table, the plate and the evening.",
+    overview: [
+      "A restaurant is judged in one evening and won over one plate at a time. Our restaurant practice designs for both: the story the room tells at first step inside — the façade, the entrance, the bar, the light — and the mechanics behind it — seating that turns tables without crowding them, acoustics that keep conversation easy, and a service flow that brings each course out hot. One design language carries the place from street to restroom corridor.",
+      "We design and build restaurants, cafés, lounges and bars across Dhaka: concept and theme development, façade and signage, host and waiting zones, dining-hall layouts with banquettes and booths, bar and counter design, open-kitchen and chef's-counter sight-lines, private dining rooms, restroom suites, and lighting scenes that shift the room from lunch to dinner. All executed turnkey by our own fit-out teams and joinery factory, so the kitchen opens on the date it was promised.",
+      "The materials are the studio's own — fluted oak, stone, smoked glass, brass and warm pendants — but every finish is specified for service, not just for the photograph: cleanable textiles, floors that survive a thousand chairs, grease-zone walls that wipe down at midnight, and lighting circuits the manager dims at seven. Hospitality finishes chosen for the third season, not the first week.",
+    ],
+    aspects: [
+      {
+        title: "Concept & Theme Development",
+        body: "Before drawings, a story — the restaurant's concept, its guests and its price point, developed into a material and colour palette, a mood and a name-feel the room carries from façade to restroom. A sense of place, not a franchise sameness.",
+      },
+      {
+        title: "Façade, Entrance & Host Zone",
+        body: "The restaurant's face on the street — signage, framed glazing and night lighting that reads at driving distance, then the entrance sequence: host desk, waiting banquette, coat drop and the first view into the hall that decides whether the walk-in stays.",
+        img: "/images/dining-glass.jpg",
+      },
+      {
+        title: "Dining Hall & Seating Layout",
+        body: "The hall planned like a stage — table grids and banquettes sized so servers can move and guests can lean in, booth and group placements, sight-lines to the bar or feature wall, and a turns-per-evening math that respects both the cover count and the comfort.",
+        img: "/images/screen-dining.jpg",
+      },
+      {
+        title: "Bar & Counter Design",
+        body: "The bar as the room's second stage — stone or fluted-timber counters with foot-rails and task light, back-bar display shelving lit like a gallery, high tables for the waiting drink, and the cocktail of concealed refrigeration, glassware storage and speed-well planning behind it.",
+        img: "/images/dining-sideboard.jpg",
+      },
+      {
+        title: "Open Kitchen & Chef's Counter",
+        body: "When the kitchen earns a view — chef's counters and pass shelving framed like joinery, exhaust and utility integration kept invisible, ticket rails and plating zones planned with the kitchen consultant so the theatre never shows the plumbing.",
+        img: "/images/dining-kitchen.jpg",
+      },
+      {
+        title: "Private Dining & Group Rooms",
+        body: "The rooms behind the hall — private dining for twelve and group tables for twenty, screened by fluted walls or smoked glass, with their own serving doors, dimmable scenes and a sound rating that keeps the celebration contained.",
+        img: "/images/living-arch.jpg",
+      },
+      {
+        title: "Lighting Scenes for Service",
+        body: "Lunch bright, dinner low, closing-time hush — pendants over every table, coves washing the walls, accent light on the bar and the pass, all on dimmable circuits zoned by service. Light is the cheapest renovation a restaurant can make; we build it in from the first drawing.",
+      },
+      {
+        title: "Furniture, Tables & Banquettes",
+        body: "Chairs and stools specified for a four-hour sitting, banquettes and booths upholstered in cleanable weaves, table tops and heights chosen for the cuisine, and everything replaceable as one piece — built by our own factory or sourced to a schedule.",
+      },
+      {
+        title: "Acoustics & Ambience",
+        body: "A full room should sound full, not deafening — acoustic ceilings and wall treatment behind the finishes, fabric and timber surfaces that absorb, background music circuits zoned with the light, and quiet zones for the tables that book every week.",
+      },
+      {
+        title: "Flooring, Walls & Cleanability",
+        body: "Porcelain and stone floors laid anti-slip and re-polishable, wall finishes graded by splash zone — grease-resistant behind the pass, wipe-down at banquette backs — so the room photographs as new in its third season, not just its first week.",
+      },
+      {
+        title: "Restroom Suites",
+        body: "Guests judge the room by its restrooms — themed vanity suites with stone tops, backlit mirrors and full-height tiling, planned with the same materials story as the hall, and ventilated, serviceable and lockable for the midnight rush.",
+      },
+      {
+        title: "Service Flow & Back-of-House",
+        body: "The invisible half — waiter stations and service corridors, dish-return and laundry routes planned so plates cross the floor unseen, staff locker and prep zones, and storage that keeps the front-of-house serene at two hundred covers.",
+      },
+    ],
+    includes: [
+      { label: "Concept & theme development", desc: "A story with a sense of place, told in materials and light." },
+      { label: "Seating & table plan", desc: "Layouts that balance covers per evening against comfort per guest." },
+      { label: "3D visualization", desc: "The room rendered — and agreed — before a single wall is touched." },
+      { label: "Working drawings & BOQ", desc: "Joinery, ceiling, electrical and lighting drawings with transparent quantities." },
+      { label: "Bar & joinery manufacturing", desc: "Bars, counters, banquettes and display walls built by our own factory." },
+      { label: "Lighting scene design", desc: "Lunch, dinner and closing scenes on dimmable circuits from day one." },
+      { label: "Furniture specification", desc: "Chairs, stools and tables chosen for service, sourced to one schedule." },
+      { label: "Acoustic & durability planning", desc: "Finishes that hold their fourth quarter — absorbed, wipeable, replaceable." },
+      { label: "Turnkey fit-out & handover", desc: "One studio accountable to the opening night, keys to light switch." },
+    ],
+    faqs: [
+      {
+        q: "How long does a restaurant fit-out take?",
+        a: "A full restaurant fit-out typically runs eight to twelve weeks from approved drawings to fire-the-stoves, with bar and joinery manufactured while the shell is prepared. If a date matters — an opening, a festival, a season — we build the programme backwards from it.",
+      },
+      {
+        q: "Can you design around a live kitchen and its exhaust?",
+        a: "Yes. We plan open kitchens, chef's counters and the pass together with your kitchen consultant — exhaust, gas, drainage and make-up air resolved on drawing, and the kitchen's stainless working inside a joinery and lighting story that makes it worth looking at.",
+      },
+      {
+        q: "Do you build the bar, banquettes and furniture too?",
+        a: "Yes — bars, counters, booth and banquette joinery are manufactured in our own factory to the same drawings and finishes as the hall, and loose furniture — chairs, stools, tables — is specified, sampled and procured as one package to the opening date.",
+      },
+      {
+        q: "We're a small café, not a fine-dining room — is that too small?",
+        a: "Not at all. Cafés and lounges are some of the most rewarding commissions we take — a counter, a lighting scene and one honest material story carry a forty-seat café as surely as a ballroom. Refreshes of existing rooms are equally welcome work.",
+      },
+    ],
+    metaTitle: "Restaurant Interior Design in Dhaka — Dining Halls, Bars & Cafés",
+    metaDescription:
+      "Restaurant interior design in Dhaka — façades, dining halls, bars, open kitchens and private dining, with lighting scenes, seating plans and turnkey fit-out by Wiremesh Design Studio.",
+  },
 ];
 
 export const getService = (slug: string) => SERVICES.find((s) => s.slug === slug);

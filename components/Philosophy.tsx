@@ -4,8 +4,8 @@ import Reveal from "./Reveal";
 import Counter from "./Counter";
 
 const STATS = [
-  { value: 6, suffix: "", label: "Ongoing & Recent Projects" },
-  { value: 5, suffix: "", label: "Dhaka Neighbourhoods Served" },
+  { value: 16, suffix: "+", label: "Years of Experience" },
+  { value: 200, suffix: "+", label: "Projects Designed & Built" },
   { value: 6, suffix: "", label: "Disciplines Under One Roof" },
   { value: 360, suffix: "°", label: "Turnkey — Design Through Handover" },
 ];
@@ -85,8 +85,9 @@ export default function Philosophy() {
           </div>
         </div>
 
-        {/* Stats rule */}
-        <div className="hairline mt-32 grid grid-cols-2 gap-x-8 gap-y-10 pt-12 md:grid-cols-4">
+        {/* Stats rule — extra desktop headroom so the collage's rotated
+            caption (which breaks the grid box) never crosses the hairline */}
+        <div className="hairline mt-24 grid grid-cols-2 gap-x-8 gap-y-10 pt-12 md:mt-44 md:grid-cols-4">
           {STATS.map((s, i) => (
             <Reveal key={s.label} delay={i * 0.08} className="text-center md:text-left">
               <p className="font-serif text-[3.4rem] font-light leading-none text-ink">

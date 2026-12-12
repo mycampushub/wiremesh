@@ -4,9 +4,10 @@ import { MAPS_LINK, OFFICE_ADDRESS, FACTORY_ADDRESS } from "@/lib/maps";
 
 const NAV = [
   { label: "Home", href: "/" },
-  { label: "Portfolio", href: "/portfolio" },
+  { label: "Projects", href: "/projects" },
   { label: "Services", href: "/services" },
-  { label: "Studio", href: "/studio" },
+  { label: "About", href: "/about" },
+  { label: "Media", href: "/media" },
   { label: "Contact", href: "/contact" },
 ];
 

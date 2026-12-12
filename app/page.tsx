@@ -11,7 +11,7 @@ import { FAQ_ITEMS } from "@/lib/faq";
 export const metadata: Metadata = {
   title: "Wiremesh Design Studio — Interior Design in Dhaka, Bangladesh",
   description:
-    "An interior design studio in Dhaka composing houses and offices of bespoke luxury — residential, corporate office, showroom and hotel interiors, designed, built and lit turnkey under one roof.",
+    "An interior design studio in Dhaka composing houses and offices of bespoke luxury — residential, corporate office, showroom, hotel and restaurant interiors, designed, built and lit turnkey under one roof.",
 };
 
 export default function Home() {

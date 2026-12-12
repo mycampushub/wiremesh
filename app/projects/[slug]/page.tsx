@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import ProjectDetail from "@/components/ProjectDetail";
 import { PROJECTS, getProject, nextProject } from "@/lib/projects";
 
-type Props = PageProps<"/portfolio/[slug]">;
+type Props = PageProps<"/projects/[slug]">;
 type DetailProps = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {

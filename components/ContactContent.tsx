@@ -83,7 +83,7 @@ export default function ContactContent() {
 
           <Reveal delay={0.24}>
             <p className="meta !text-champagne/60">
-              Visits by appointment — at your site, or at the Baridhara office
+              Visits by appointment — at your site, or at the Madani Avenue office
             </p>
           </Reveal>
         </div>
@@ -146,6 +146,7 @@ export default function ContactContent() {
                     <option>Corporate office interior</option>
                     <option>Showroom interior</option>
                     <option>Hotel &amp; resort interior</option>
+                    <option>Restaurant &amp; café interior</option>
                     <option>Kitchen &amp; dining</option>
                     <option>Furniture &amp; joinery</option>
                     <option>Lighting solutions</option>

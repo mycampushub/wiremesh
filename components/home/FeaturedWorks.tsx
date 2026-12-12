@@ -25,8 +25,8 @@ export default function FeaturedWorks() {
             </Reveal>
           </div>
           <Reveal delay={0.16}>
-            <Link href="/portfolio" className="link-line text-[0.68rem] uppercase tracking-[0.3em] text-ink">
-              View all works
+            <Link href="/projects" className="link-line text-[0.68rem] uppercase tracking-[0.3em] text-ink">
+              View all projects
             </Link>
           </Reveal>
         </div>
@@ -39,7 +39,7 @@ export default function FeaturedWorks() {
                 <article className="grid items-center gap-x-14 gap-y-8 py-14 md:grid-cols-12 md:py-16">
                   {/* Plate */}
                   <Link
-                    href={`/portfolio/${p.slug}`}
+                    href={`/projects/${p.slug}`}
                     data-cursor="View"
                     aria-label={`${p.title} — ${p.place}`}
                     className={`group relative block md:col-span-7 ${flip ? "md:order-2" : ""}`}
@@ -76,7 +76,7 @@ export default function FeaturedWorks() {
                     </p>
                     <p className="mt-7">
                       <Link
-                        href={`/portfolio/${p.slug}`}
+                        href={`/projects/${p.slug}`}
                         className="link-line text-[0.66rem] uppercase tracking-[0.3em] text-ink"
                       >
                         View project

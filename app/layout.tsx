@@ -7,6 +7,7 @@ import Preloader from "@/components/Preloader";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MapStrip from "@/components/MapStrip";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -31,15 +32,15 @@ export const metadata: Metadata = {
     process.env.NEXT_PUBLIC_SITE_URL || "https://wiremesh.pages.dev"
   ),
   title: {
-    default: "Wiremesh Design Studio — Interior Design in Dhaka: Residential, Office, Showroom, Hotel & Resort",
+    default: "Wiremesh Design Studio — Interior Design in Dhaka: Residential, Office, Showroom, Hotel, Restaurant",
     template: "%s — Wiremesh Design Studio",
   },
   description:
-    "Wiremesh Design Studio is an interior design studio in Dhaka, Bangladesh — residential, corporate office, showroom and hotel & resort interior design, delivered end-to-end: fit-out, furniture, kitchens, wardrobes and lighting.",
+    "Wiremesh Design Studio is an interior design studio in Dhaka, Bangladesh — residential, corporate office, showroom, hotel & resort and restaurant interior design, delivered end-to-end: fit-out, furniture, kitchens, wardrobes and lighting.",
   openGraph: {
-    title: "Wiremesh Design Studio — Interior Design in Dhaka: Residential, Office, Showroom, Hotel & Resort",
+    title: "Wiremesh Design Studio — Interior Design in Dhaka: Residential, Office, Showroom, Hotel, Restaurant",
     description:
-      "Interior design studio in Dhaka — residential, corporate office, showroom and hotel & resort interiors, designed and built turnkey: fit-out, furniture, kitchens, wardrobes and lighting.",
+      "Interior design studio in Dhaka — residential, corporate office, showroom, hotel & resort and restaurant interiors, designed and built turnkey: fit-out, furniture, kitchens, wardrobes and lighting.",
     type: "website",
   },
 };
@@ -67,6 +68,8 @@ export default function RootLayout({
         <Preloader />
         <Cursor />
         <Header />
+        {/* The studio on WhatsApp — floating disc, bottom-right, all pages */}
+        <WhatsAppButton />
         <main className="flex-1">{children}</main>
         {/* The studio on the map — a full-width strip on every page,
             placed above the footer (as on the contact page) rather than

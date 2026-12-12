@@ -8,7 +8,7 @@ import Marquee from "@/components/Marquee";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Residential, corporate office, showroom and hotel & resort interior design in Dhaka — every sector designed, built and lit end-to-end by Wiremesh Design Studio.",
+    "Residential, corporate office, showroom, hotel & resort and restaurant interior design in Dhaka — every sector designed, built and lit end-to-end by Wiremesh Design Studio.",
 };
 
 const FINISHES = [
@@ -29,10 +29,10 @@ export default function ServicesPage() {
         eyebrow="Our Services"
         title={
           <>
-            Four sectors, <span className="serif-italic text-champagne">one studio</span>
+            Five sectors, <span className="serif-italic text-champagne">one studio</span>
           </>
         }
-        intro="Residential interiors, corporate offices, showrooms, hotels and resorts — every sector of a Wiremesh commission is designed, built and lit under one roof, from first site visit to the final switch of a lamp."
+        intro="Residential interiors, corporate offices, showrooms, hotels, restaurants and cafés — every sector of a Wiremesh commission is designed, built and lit under one roof, from first site visit to the final switch of a lamp."
         img="/images/kitchen-open-plan.jpg"
         meta="Dhaka · Bangladesh"
       />

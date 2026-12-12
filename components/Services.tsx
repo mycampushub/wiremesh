@@ -15,7 +15,7 @@ const CAPABILITIES = [
 ];
 
 /**
- * The studio's services: an index of the four sectors we design for.
+ * The studio's services: an index of the five sectors we design for.
  * Hovering a row summons a floating plate that trails the cursor
  * (fine pointers only); each row opens the service's detail page.
  */
@@ -70,7 +70,7 @@ export default function Services() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="meta max-w-sm !text-mist md:text-right">
-              Four sectors, one roof — every scope end-to-end.
+              Five sectors, one roof — every scope end-to-end.
             </p>
           </Reveal>
         </div>

@@ -1,0 +1,5 @@
+# Cloudflare Pages redirects — legacy URLs after the 2026 restructure
+# (portfolio → projects, studio → about)
+/portfolio                     /projects            301
+/portfolio/:slug              /projects/:slug      301
+/studio                       /about               301

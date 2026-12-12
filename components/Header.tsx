@@ -6,9 +6,10 @@ import { useEffect, useState } from "react";
 
 const LINKS = [
   { label: "Home", href: "/" },
-  { label: "Portfolio", href: "/portfolio" },
+  { label: "Projects", href: "/projects" },
   { label: "Services", href: "/services" },
-  { label: "Studio", href: "/studio" },
+  { label: "About", href: "/about" },
+  { label: "Media", href: "/media" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -65,7 +66,7 @@ export default function Header() {
           </Link>
 
           {/* Desktop links */}
-          <nav className="hidden items-center gap-9 lg:flex">
+          <nav className="hidden items-center gap-7 xl:gap-9 lg:flex">
             {LINKS.map((l) => (
               <Link
                 key={l.href}
@@ -129,7 +130,7 @@ export default function Header() {
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="mask-line font-serif text-[2.9rem] font-light text-ivory"
+                className="mask-line font-serif text-[2.4rem] font-light text-ivory sm:text-[2.9rem]"
               >
                 <span
                   style={{

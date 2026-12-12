@@ -21,7 +21,7 @@ export default function MapStrip() {
       <div className="relative border-y border-ivory/10">
         <iframe
           src={MAPS_EMBED}
-          title="Wiremesh Design Studio — Baridhara DOHS, Dhaka"
+          title="Wiremesh Design Studio — Uday Green Garden, Madani Avenue, Dhaka"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
           aria-hidden="true"

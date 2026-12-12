@@ -5,18 +5,18 @@ import Reveal from "../Reveal";
 import Counter from "../Counter";
 
 /**
- * ── Placeholder figures ─────────────────────────────────────────
- * The studio's public pages don't state real figures yet; these two
- * are editable stand-ins. Set them to the real numbers when known.
+ * ── Figures ────────────────────────────────────────────────────
+ * Years (16+) and projects (200+) confirmed with the studio. The
+ * remaining figure is an editable stand-in; set it to a real
+ * number when known.
  * ────────────────────────────────────────────────────────────────
  */
-const YEARS_OF_EXPERIENCE = 8;
-const PROJECTS_DELIVERED = 40;
+const YEARS_OF_EXPERIENCE = 16;
+const PROJECTS_DELIVERED = 200;
 
 const STATS = [
   { value: YEARS_OF_EXPERIENCE, suffix: "+", label: "Years of Experience" },
   { value: PROJECTS_DELIVERED, suffix: "+", label: "Projects Designed & Built" },
-  { value: 5, suffix: "+", label: "Dhaka Neighbourhoods Served" },
   { value: 360, suffix: "°", label: "Turnkey, Drawing to Handover" },
 ];
 
@@ -47,10 +47,10 @@ export default function PhilosophyTeaser() {
             </Reveal>
             <Reveal delay={0.24}>
               <Link
-                href="/studio"
+                href="/about"
                 className="link-line mt-10 inline-block text-[0.68rem] uppercase tracking-[0.3em] text-ink"
               >
-                Enter the Studio
+                About the studio
               </Link>
             </Reveal>
           </div>
@@ -58,9 +58,9 @@ export default function PhilosophyTeaser() {
           {/* Plate */}
           <Reveal delay={0.12} className="lg:col-span-5">
             <Link
-              href="/studio"
+              href="/about"
               data-cursor="View"
-              aria-label="Inside a Wiremesh residence — visit the studio page"
+              aria-label="Inside a Wiremesh residence — visit the about page"
               className="group block"
             >
               <div className="img-zoom relative aspect-[4/5] overflow-hidden">
@@ -79,7 +79,7 @@ export default function PhilosophyTeaser() {
         </div>
 
         {/* Stats rule */}
-        <div className="hairline mt-20 grid grid-cols-2 gap-x-8 gap-y-10 pt-12 md:grid-cols-4">
+        <div className="hairline mt-20 grid grid-cols-2 gap-x-8 gap-y-10 pt-12 md:grid-cols-3">
           {STATS.map((s, i) => (
             <Reveal key={s.label} delay={i * 0.08} className="text-center md:text-left">
               <p className="font-serif text-[3.2rem] font-light leading-none text-ink">

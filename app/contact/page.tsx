@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Book a consultation with Wiremesh Design Studio — interior design for houses and offices in Dhaka and beyond.",
+    "Book a consultation with Wiremesh Design Studio — interior design for houses, offices and restaurants in Dhaka and beyond.",
 };
 
 export default function ContactPage() {
@@ -24,14 +24,14 @@ export default function ContactPage() {
     "@type": "LocalBusiness",
     name: "Wiremesh Design Studio",
     description:
-      "Interior design studio in Dhaka, Bangladesh — residential, corporate office, showroom and hotel & resort interiors, designed and built turnkey.",
+      "Interior design studio in Dhaka, Bangladesh — residential, corporate office, showroom, hotel & resort and restaurant interiors, designed and built turnkey.",
     telephone: "+880 1736-091458",
     priceRange: "$$$",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "House 308, Road 04, Baridhara DOHS",
+      streetAddress: "Uday Green Garden, DIU Campus Road, Madani Avenue",
       addressLocality: "Dhaka",
-      postalCode: "1206",
+      postalCode: "1212",
       addressCountry: "BD",
     },
     sameAs: SOCIALS.map((s) => s.href),
@@ -75,7 +75,7 @@ export default function ContactPage() {
               <p className="mt-6 text-[0.88rem] font-light leading-7 text-taupe">
                 Office — {OFFICE_ADDRESS}. Factory — {FACTORY_ADDRESS}. The
                 studio works across Dhaka and beyond; visits by appointment,
-                at your site or at the Baridhara office.
+                at your site or at the Madani Avenue office.
               </p>
             </Reveal>
             <Reveal delay={0.24}>
@@ -103,7 +103,7 @@ export default function ContactPage() {
               <div className="relative aspect-[16/9] overflow-hidden md:aspect-[16/8]">
                 <iframe
                   src={MAPS_EMBED}
-                  title="Wiremesh Design Studio — Baridhara DOHS, Dhaka"
+                  title="Wiremesh Design Studio — Uday Green Garden, Madani Avenue, Dhaka"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                   allowFullScreen
@@ -123,8 +123,8 @@ export default function ContactPage() {
               </div>
             </div>
             <p className="meta mt-4 !text-taupe">
-              Pinned to the studio&rsquo;s office in Baridhara DOHS — opens the
-              full map with directions.
+              Pinned to the studio&rsquo;s office at Uday Green Garden — opens
+              the full map with directions.
             </p>
           </Reveal>
         </div>

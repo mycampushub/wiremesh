@@ -4,7 +4,7 @@ import Link from "next/link";
 import Reveal from "../Reveal";
 import { SERVICES } from "@/lib/services";
 
-/** The studio's four sectors, condensed — each opens its detail page. */
+/** The studio's five sectors, condensed — each opens its detail page. */
 export default function ServicesTeaser() {
   return (
     <section className="hairline bg-parchment py-24 md:py-32">
@@ -16,7 +16,7 @@ export default function ServicesTeaser() {
             </Reveal>
             <Reveal delay={0.08}>
               <h2 className="display-2 mt-6 text-ink">
-                Four sectors, <span className="serif-italic text-gold">one studio</span>
+                Five sectors, <span className="serif-italic text-gold">one studio</span>
               </h2>
             </Reveal>
           </div>

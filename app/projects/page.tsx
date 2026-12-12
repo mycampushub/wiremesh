@@ -4,22 +4,22 @@ import PageHero from "@/components/PageHero";
 import WorksGrid from "@/components/WorksGrid";
 
 export const metadata: Metadata = {
-  title: "Portfolio",
+  title: "Projects",
   description:
-    "Selected works by Wiremesh Design Studio — private residence projects in Dhaka, designed, built and lit under one roof.",
+    "Selected projects by Wiremesh Design Studio — private residences in Dhaka, designed, built and lit under one roof. Browse each project's image gallery.",
 };
 
-export default function PortfolioPage() {
+export default function ProjectsPage() {
   return (
     <>
       <PageHero
-        eyebrow="Selected Works"
+        eyebrow="Selected Projects"
         title={
           <>
-            A portfolio of <span className="serif-italic text-champagne">quiet</span> statements
+            A collection of <span className="serif-italic text-champagne">quiet</span> statements
           </>
         }
-        intro="Selected residence projects in and around Dhaka — each drawn, built and lit under one roof. Enter any room; each opens onto its own story."
+        intro="Selected residence projects in and around Dhaka — each drawn, built and lit under one roof. Open any gallery; every image of every project is waiting there."
         img="/images/dining-glass.jpg"
         meta="Selected Projects · 2026 — Dhaka"
       />

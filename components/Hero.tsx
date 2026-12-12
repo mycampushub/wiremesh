@@ -94,16 +94,16 @@ export default function Hero() {
           style={{ animationDelay: "1.0s" }}
         >
           Bespoke luxury with understated confidence — interiors for
-          residences, offices, showrooms and hotels, composed from organic
-          textures and delivered turnkey. Dhaka · Bangladesh.
+          residences, offices, showrooms, hotels and restaurants, composed
+          from organic textures and delivered turnkey. Dhaka · Bangladesh.
         </p>
 
         <div
           className="fade-in-slow mt-11 flex flex-wrap items-center justify-center gap-4"
           style={{ animationDelay: "1.15s" }}
         >
-          <Link href="/portfolio" className="btn btn-solid">
-            View the Portfolio
+          <Link href="/projects" className="btn btn-solid">
+            View the Projects
           </Link>
           <Link href="/contact" className="btn btn-ghost">
             Book a Consultation
